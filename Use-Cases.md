@@ -2,7 +2,7 @@ Use cases for user stories
 
 ##Title
 
-###Place 1
+
 
 Hello, this is some text to fill in this, [here](#place-2), is a link to the second place.
 
@@ -206,3 +206,5 @@ Basic Flow|1.Trigger is satisfied. 2.Borrower can view a list of books that were
 Alternative Flow|None
 Exception Flow|None
 Includes| 
+
+###Place 1
