@@ -11,9 +11,9 @@ Welcome to the BookBuddies wiki!
 = Project
 
 === Project Part 2:
-* https://en.wikipedia.org/wiki/AsciiDoc[UI and Storyboard]
+* https://en.wikipedia.org/wiki/AsciiDoc[UI Mockup]
 * [Use Cases]
-* [Release Planning]
+* [Release Plan]
 * [Glossary]
 
 === Project Part 3:
