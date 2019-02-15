@@ -1,8 +1,8 @@
 # Book
 A book in the context of the app is a reference to a real, physical print copy of a book belonging to an owner. A book can be temporarily be borrowed by a borrower. A book has the attributes:
-1.       Title – The title of the book, entered by the owner
-2.       Author – The author of the book, entered by the owner
-3.       ISBN – The unique ISBN for a given print run of a book, scanned in by owner, used for borrowing transactional purposes.
+1.Title – The title of the book, entered by the owner
+2.Author – The author of the book, entered by the owner
+3.ISBN – The unique ISBN for a given print run of a book, scanned in by owner, used for borrowing transactional purposes.
 4.       Description – Short description of the book, written by owner, used by potential borrower to get info about book. Used by search to get keywords.
 5.       Photo (Optional) – A photo attached to the book, intended to show cover. Uploaded by Owner
 6.       Status – the current status of the book (Available, Requested, Borrowed) for owner; (Available, Pending, Accepted, Borrowing) for a [potential] borrower.
