@@ -1,4 +1,4 @@
-**Book**
+# Book
 A book in the context of the app is a reference to a real, physical print copy of a book belonging to an owner. A book can be temporarily be borrowed by a borrower. A book has the attributes:
 1.       Title – The title of the book, entered by the owner
 2.       Author – The author of the book, entered by the owner
@@ -13,8 +13,7 @@ The owner of a book may edit the Title, Author, Description, and photo as well a
 Owner has viewing access to all a book’s attributes in some way.
 Borrower can see all attributes except for Requests.
 
-User
-
+# User
 Any person using the app, a user can have the role of owner or borrower, depending on the context. Any user should have a profile. All users have the same actions available to them:
 Add a Book they own to their library to be available for borrowing
 Edit information on that book
@@ -28,26 +27,23 @@ View books available for borrow
 View relevant information for said books (description, owner, etc)
 Request an available book to borrow
 Accept or decline borrow requests on books they are owner of.
- Scan books for various function
+Scan books for various function
 Adding an owned book to library
 Checking out a book for borrowing
 Returning a borrowed book to the owner
 Join and interact with a Club
 Create a new Club
 
-Owner
+# Owner
 The role of a user in the context of a book they personally own a copy of. A user has the role of owner on books they add to their personal library. A book’s owner can modify or delete aspects of the book’s info including Description, attached photo, and other identification details. 
 
-Potential Borrower
+# Potential Borrower
 A role used to describe a user who has requested a book from an owner but the owner has neither accepted or declined the request.
 
-Borrower
+# Borrower
 The role of a user in the context of a book they have in temporarily borrowed from a different owner. The user has requested the book, the owner has accepted the request and the borrower has scanned out the book. A borrower may return a book by meeting with the book’s owner and scanning back in the book.
 
-
-
-
-Wow Factor
+# Wow Factor
 To allow users to further engage and network with other users, we offer these functionalities
 Clubs - Allows a user to start a book club, and allow people to join their club
 Event Scheduling - Allows members of a club to coordinate meeting times
