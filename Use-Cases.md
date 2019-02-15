@@ -38,7 +38,7 @@ Use cases for user stories
 |Exception Flow	|3.1-System alerts user to complete the form properly and refuse to store any value.|
 |Includes	|None|
 
-<a name="US-01.01.02"></a>
+<a name="US-01.02.01"></a>
 
 | Type | Description |
 | ---- | ----------- |
