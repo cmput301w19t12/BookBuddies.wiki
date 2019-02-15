@@ -9,7 +9,6 @@ Welcome to the BookBuddies wiki!
 * Johnson Zhao
 
 = Project
-
 === Project Part 2:
 * https://github.com/cmput301w19t12/BookBuddies/wiki/UI-Mockup[UI Mockup]
 * https://github.com/cmput301w19t12/BookBuddies/wiki/Use-Cases[Use Cases]
