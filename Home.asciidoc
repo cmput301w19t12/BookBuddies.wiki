@@ -1,6 +1,6 @@
 Welcome to the BookBuddies wiki!
 
-### Team Members
+= Team Members
 * Brian Grenier
 * Dexter Fournier 
 * Ayub Ahmed
