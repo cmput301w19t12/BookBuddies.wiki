@@ -230,6 +230,20 @@ Alternative Flow|None
 Exception Flow|None
 Includes| 
 
+Type Description
+-----
+ID	05.03.01
+Name	Notify Borrower
+Participating Actors	Owner/Borrower
+Goal	 I want to be notified of an accepted request.
+Trigger	Owner accepts the borrower's request
+Precondition	Owner accepts the borrower's request for a certain book and Borrower is logged in.
+Postcondition	Updates status of that book for all.
+Basic Flow	1.Precondition is satisfied. 2.Borrower automatically gets a pop-up displaying the book request that was accepted.
+Alternative Flow	NOne
+Exception Flow	NOne
+Includes
+
 <a name="US-05.04.01"></a>
 
 Type|Description
