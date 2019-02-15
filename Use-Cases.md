@@ -1,9 +1,28 @@
+<a name="top-of-page"></a>
 Use cases for user stories
 
 ### User Stories
-* [US 0.1.01.01](#US-0.1.01.01)
+* [US 01.01.01](#US-01.01.01)
+* [US 01.02.01](#US-01.02.01)
+* [US 01.03.01](#US-01.03.01)
+* [US 01.04.01](#US-01.04.01)
+* [US 01.05.01](#US-01.05.01)
+---
+* [US 03.01.01](#US-03.01.01)
+* [US 03.02.01](#US-03.02.01)
+---
+* [US 04.01.01](#US-04.01.01)
+* [US 04.02.01](#US-04.02.01)
+* [US 04.03.01](#US-04.03.01)
+* [US 04.04.01](#US-04.04.01)
+---
+* [US 05.01.01](#US-05.01.01)
+* [US 05.02.01](#US-05.02.01)
+* [US 05.03.01 (DNE)](#US-05.03.01)
+* [US 05.04.01](#US-05.04.01)
+---
 
-<a name="US-0.1.01.01"></a>
+<a name="US-01.01.01"></a>
 
 |Type 	|Description|
 |---	|---|
@@ -19,6 +38,8 @@ Use cases for user stories
 |Exception Flow	|3.1-System alerts user to complete the form properly and refuse to store any value.|
 |Includes	|None|
 
+<a name="US-01.01.02"></a>
+
 | Type | Description |
 | ---- | ----------- |
 | ID | 01.01.02 |
@@ -32,6 +53,8 @@ Use cases for user stories
 | Alternative Flow | None |
 | Exception Flow | |	
 | Includes | |	
+
+<a name="US-01.03.01"></a>
 
 |Type |Description|
 |---|---
@@ -47,6 +70,8 @@ Alternative Flow|None
 Exception Flow|None
 Includes| 
 
+<a name="US-01.04.01"></a>
+
 Type |Description
 -----|-----
 ID|01.04.01
@@ -60,6 +85,8 @@ Basic Flow|1."My Library" is selected from "Tab" Menu on the bottom. 2. System d
 Alternative Flow|2.1-To view further details such as ISBN and borrowing status, simply click the "Book" and be led into the "Descriptioncription" page.
 Exception Flow|None
 Includes| 
+
+<a name="US-01.05.01"></a>
 
 Type |Description
 -----|-----
@@ -75,6 +102,8 @@ Alternative Flow|None
 Exception Flow|NOne
 Includes| 
 
+<a name="US-03.01.01"></a>
+
 Type |Description
 -----|-----
 ID|03.01.01
@@ -88,6 +117,8 @@ Basic Flow|1.User switches to "Browse" page through tab menu. 2.Input book title
 Alternative Flow|2.1-Close Search Bar
 Exception Flow|3.1-None of the books match search key, display empty list.
 Includes| 
+
+<a name="US-03.02.01"></a>
 
 Type |Description
 -----|-----
@@ -103,6 +134,8 @@ Alternative Flow|None
 Exception Flow|None
 Includes|3.1.1
 
+<a name="US-04.01.01"></a>
+
 Type |Description
 -----|-----
 ID|04.01.01
@@ -116,6 +149,8 @@ Basic Flow|1.From selected search result, we are taken onto public "Description"
 Alternative Flow|2.1-"Back" arrow is clicked, return to "search bar"
 Exception Flow|None
 Includes|3.1.1; 3.2.1
+
+<a name="US-04.02.01"></a>
 
 Type |Description
 -----|-----
@@ -131,6 +166,8 @@ Alternative Flow|2.1-To display further details such as description and owner na
 Exception Flow|None
 Includes| 
 
+<a name="US-04.03.01"></a>
+
 Type |Description
 -----|-----
 ID|04.03.01
@@ -144,6 +181,8 @@ Basic Flow|1.Owner is logged in and is on any page. 2.Notification file is activ
 Alternative Flow|2.1-No requests, does nothing.
 Exception Flow|None
 Includes|4.1.1
+
+<a name="US-04.04.01"></a>
 
 Type |Description
 -----|-----
@@ -159,6 +198,8 @@ Alternative Flow|None
 Exception Flow|None
 Includes| 
 
+<a name="US-05.01.01"></a>
+
 Type |Description
 -----|-----
 ID|05.01.01
@@ -172,6 +213,8 @@ Basic Flow|1.Tap "accept" button besides a user-name on the second layer of "Des
 Alternative Flow|None
 Exception Flow|None
 Includes| 
+
+<a name="US-05.02.01"></a>
 
 Type |Description
 -----|-----
@@ -187,6 +230,8 @@ Alternative Flow|None
 Exception Flow|None
 Includes| 
 
+<a name="US-05.04.01"></a>
+
 Type|Description
 -----|-----
 ID|05.04.01
@@ -201,3 +246,4 @@ Alternative Flow|None
 Exception Flow|None
 Includes| 
 
+[Back to top](#top-of-page)
