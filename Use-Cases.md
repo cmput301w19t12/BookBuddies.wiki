@@ -1,6 +1,6 @@
 Use cases for user stories
 
-
+[bottom](#bottomofpage)
 
 |Type 	|Description|
 |---	|---|
@@ -198,3 +198,4 @@ Alternative Flow|None
 Exception Flow|None
 Includes| 
 
+{#bottomofpage}
