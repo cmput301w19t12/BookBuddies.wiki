@@ -12,9 +12,9 @@ Welcome to the BookBuddies wiki!
 
 === Project Part 2:
 * https://github.com/cmput301w19t12/BookBuddies/wiki/UI-Mockup[UI Mockup]
-* [Use Cases]
-* [Release Plan]
-* [Glossary]
+* https://github.com/cmput301w19t12/BookBuddies/wiki/Use-Cases[Use Cases]
+* https://github.com/cmput301w19t12/BookBuddies/wiki/Release-Plan[Release Plan]
+* https://github.com/cmput301w19t12/BookBuddies/wiki/Glossary[Glossary]
 
 === Project Part 3:
 
