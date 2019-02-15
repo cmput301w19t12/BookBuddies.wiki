@@ -42,7 +42,7 @@ Use cases for user stories
 
 | Type | Description |
 | ---- | ----------- |
-| ID | 01.01.02 |
+| ID | 01.02.01 |
 | Name | Owner_ViewDescr |
 | Participating Actors | User(as Owner) |
 | Goal | As an owner, I want the book description by scanning it off the book (at least the ISBN). |
