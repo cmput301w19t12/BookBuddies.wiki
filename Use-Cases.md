@@ -13,3 +13,17 @@ Use cases for user stories
 |Alternative Flow	|2.1-"Cancel" Button on "Add to MyBooks" page is clicked, go back to "account" page.|
 |Exception Flow	|3.1-System alerts user to complete the form properly and refuse to store any value.|
 |Includes	|None|
+
+| Type | Description |
+| ---- | ----------- |
+| ID | 01.01.02 |
+| Name | Owner_ViewDescr |
+| Participating Actors | User(as Owner) |
+| Goal | As an owner, I want the book description by scanning it off the book (at least the ISBN). |
+| Trigger | User selects "Description" Button on "MyLibrary" page. |
+| Precondition | User is logged in and intends to find a book's description in his own book library. |
+| Postcondition | Description of the requested book is popped up. |
+| Basic Flow | |	
+| Alternative Flow | None |
+| Exception Flow | |	
+| Includes | |	
