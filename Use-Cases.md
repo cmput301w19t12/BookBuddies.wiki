@@ -129,6 +129,34 @@ Basic Flow|1.At least one book on "My Library" is tapped. 2.Check-box is display
 Alternative Flow|2.1-User may cancel delete by clicking anywhere other than the delete button.
 Exception Flow|None
 
+Type |Description
+-----|-----
+ID|02.01.01
+Name|Create\_Profile
+Participating Actors|Any
+Goal|As an owner or borrower, I want a profile with a unique username and my contact information.
+Trigger|As soon as we are on "Your User Name", we can begin inputting field values.
+Precondition|User is on "Your User Name".
+Postcondition|User profile updated.
+Basic Flow|1. We move onto "Your User Name" page 2.Tap the fields you want to change 3.User inputs all fields values. 4.Click "Pencil" to save. 5.Check and store values. 
+Alternative Flow|2.1-"Cancel" Button is clicked, go back to "My Library" page without further actions.
+Exception Flow|3.1-System alerts user to complete the form properly by hi-lighting the fields and refuse to store any value.
+Includes|None
+
+Type |Description
+-----|-----
+ID|02.02.01
+Name|Edit Contact Info
+Participating Actors|Any
+Goal|As an owner or borrower, I want a profile with a unique username and my contact information.
+Trigger|As soon as we are on "Your User Name", we can begin inputting field values.
+Precondition|User is on "Your User Name".
+Postcondition|User profile updated.
+Basic Flow|1. We move onto "Your User Name" page 2.Tap the fields you want to change 3.User inputs all fields values. 4.Click "Pencil" to save. 5.Check and store values. 
+Alternative Flow|2.1-"Cancel" Button is clicked, go back to "My Library" page without further actions.
+Exception Flow|3.1-System alerts user to complete the form properly by hi-lighting the fields and refuse to store any value.
+Includes|None
+
 <a name="US-03.01.01"></a>
 
 Type |Description
