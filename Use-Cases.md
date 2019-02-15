@@ -102,6 +102,33 @@ Alternative Flow|None
 Exception Flow|NOne
 Includes| 
 
+Type |Description
+-----|-----
+ID|01.06.01
+Name|Owner\_Edit
+Participating Actors|Owner
+Goal|As an owner, I want to view and edit a book description in my books.
+Trigger|"Pencil" Button is clicked.
+Precondition|User is logged in and intends edit book description in his library.
+Postcondition|Book updated and added to user's "My library".
+Basic Flow|1."(pencil)" Button on "Description" page (from "My Library") is clicked. 2.Move to "Edit" page. 3.User inputs all fields values. 4.Check and store values. 5.Pass intent into "My Library" page.
+Alternative Flow|2.1-"Cancel" Button on "Edit" page is clicked, go back to "My Library" page without further actions.
+Exception Flow|3.1-System alerts user to complete the form properly by hi-lighting the fields and refuse to store any value.
+Includes|None
+
+Type |Description
+-----|-----
+ID|01.07.01
+Name|Owner\_Delete
+Participating Actors|Owner
+Goal|As an owner, I want to delete a book in my books.
+Trigger|"Delete" button is pressed
+Precondition|User is logged in and intends delete book description in his library. At least one of the books is selected.
+Postcondition|Book deleted from user's library.
+Basic Flow|1.At least one book on "My Library" is tapped. 2.Check-box is displayed and selected. 3.User confirms delete. 4. That book disappears from"My Library".
+Alternative Flow|2.1-User may cancel delete by clicking anywhere other than the delete button.
+Exception Flow|None
+
 <a name="US-03.01.01"></a>
 
 Type |Description
