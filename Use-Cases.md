@@ -23,7 +23,7 @@ Use cases for user stories
 ---
 * [US 05.01.01](#US-05.01.01)
 * [US 05.02.01](#US-05.02.01)
-* [US 05.03.01 (DNE)](#US-05.03.01)
+* [US 05.03.01](#US-05.03.01)
 * [US 05.04.01](#US-05.04.01)
 ---
 
@@ -289,6 +289,8 @@ Basic Flow|1.Trigger is satisfied. 2.Remove that borrower from the list of reque
 Alternative Flow|None
 Exception Flow|None
 Includes| 
+
+<a name="US-05.03.01"></a>
 
 Type|Description
 -----|-----
