@@ -11,10 +11,10 @@ Welcome to the BookBuddies wiki!
 = Project
 
 === Project Part 2:
-*[UI and Storyboard]
-*[Use Cases]
-*[Release Planning]
-*[Glossary]
+* https://en.wikipedia.org/wiki/AsciiDoc[UI and Storyboard]
+* [Use Cases]
+* [Release Planning]
+* [Glossary]
 
 === Project Part 3:
 
