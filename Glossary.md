@@ -25,23 +25,41 @@ Borrower can see all attributes except for Requests.
 
 ### User
 Any person using the app, a user can have the role of owner or borrower, depending on the context. Any user should have a profile. All users have the same actions available to them:
-Add a Book they own to their library to be available for borrowing
-Edit information on that book
-View all my books, both owned and borrowing
-View relevant information for said books (description, status, etc) 
-Delete a book I own from my library.
-Access and edit their own profile.
-View other user’s public profiles.
-Search for & Browse books available for borrow
-View books available for borrow
-View relevant information for said books (description, owner, etc)
-Request an available book to borrow
-Accept or decline borrow requests on books they are owner of.
-Scan books for various function
-Adding an owned book to library
-Checking out a book for borrowing
-Returning a borrowed book to the owner
-Join and interact with a Club
+
+* Add a Book they own to their library to be available for borrowing
+
+* Edit information on that book
+
+* View all my books, both owned and borrowing
+
+* View relevant information for said books (description, status, etc) 
+
+* Delete a book I own from my library.
+
+* Access and edit their own profile.
+
+* View other user’s public profiles.
+
+* Search for & Browse books available for borrow
+
+* View books available for borrow
+
+* View relevant information for said books (description, owner, etc)
+
+* Request an available book to borrow
+
+* Accept or decline borrow requests on books they are owner of.
+
+* Scan books for various function
+
+* Adding an owned book to library
+
+* Checking out a book for borrowing
+
+* Returning a borrowed book to the owner
+
+* Join and interact with a Club
+
 Create a new Club
 
 ### Owner
