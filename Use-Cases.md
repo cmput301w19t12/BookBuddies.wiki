@@ -321,145 +321,121 @@ Alternative Flow|None
 Exception Flow|None
 Includes| 
 
-ID 06.01.01
-Name: Lend by Scanning 
-Participating Actors: User (as Owner)
-Goal: As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
-Trigger: User (as Owner) selects “ISBN” button on “Edit” page.
-Precondition: There is an available book which will be borrowed from owner.
-Postcondition: Owner will hand over the borrowed book by scanning the book ISBN code.
-Basic Flow: 1. Click the book under “Available” list in “Owned by me”
-2. Click “Black pencil” Button
-2. “ISBN” button on “Edit” page is clicked.
-3. The book ISBN code will be scanned after that.
-4.ISBN code will be automatically saved on ISBN line
-Alternative Flow: 3.1 ISBN code is typed.
-Exception Flow: No ISBN code is saved
-4.1 User (as owner) chooses not to save the ISBN code.
-Include: None
+Type|Description
+ID|06.01.01
+-----|-----
+Name:|Lend by Scanning 
+Participating Actors:|User (as Owner)
+Goal:|As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
+Trigger:|User (as Owner) selects “ISBN” button on “Edit” page.
+Precondition:|There is an available book which will be borrowed from owner.
+Postcondition:|Owner will hand over the borrowed book by scanning the book ISBN code.
+Basic Flow:|1. Click the book under “Available” list in “Owned by me” 2. Click “Black pencil” Button 2. “ISBN” button on “Edit” page is clicked. 3. The book ISBN code will be scanned after that. 4.ISBN code will be automatically saved on ISBN line
+Alternative Flow:|3.1 ISBN code is typed.
+Exception Flow:|No ISBN code is saved. 4.1 User (as owner) chooses not to save the ISBN code.
+Include:|None
 
+Type|Description
+ID:|06.02.01
+-----|-----
+Name:|Confirm borrow by Scanning 
+Participating Actors:|User (as borrower)
+Goal:|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
+Trigger:|1. User (as borrower) selects “ISBN” button on “Edit” page.
+Precondition:|There is an available book which will be borrowed from owner.
+Postcondition:|Borrower will receive an accepted book by scanning the book ISBN code to confirm it has borrowed.
+Basic Flow:| 1. Click the red button near “Borrowed from Buddy” 2. “ISBN” button on “Edit” page is clicked. 3. The book ISBN code will be scanned after that. 4.ISBN code will be automatically saved on ISBN line
+Alternative Flow:| 3.1 ISBN code is typed
+Exception Flow: |No ISBN code is saved. 4.1 User (as borrower) chooses not to save the ISBN code.
+Include: |None
 
-ID: 06.02.01
-Name: Confirm borrow by Scanning 
-Participating Actors: User (as borrower)
-Goal: As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
-Trigger:1. User (as borrower) selects “ISBN” button on “Edit” page.
-Precondition: There is an available book which will be borrowed from owner.
-Postcondition: Borrower will receive an accepted book by scanning the book ISBN code to confirm it has borrowed.
-Basic Flow: 
-1. Click the red button near “Borrowed from Buddy”
-2. “ISBN” button on “Edit” page is clicked.
-3. The book ISBN code will be scanned after that.
-4.ISBN code will be automatically saved on ISBN line
-Alternative Flow: 3.1 ISBN code is typed
-Exception Flow: No ISBN code is saved
-4.1 User (as borrower) chooses not to save the ISBN code.
-Include: None
+Type|Description
+ID:| 06.03.01
+-----|-----
+Name: |Borrower view borrowed book
+Participating Actors:| User (as borrower)
+Goal:|As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.
+Trigger: |User (as borrower) Click book from “Borrowed from Buddy” 
+Precondition:| There is an available book which has borrowed from owner.
+Postcondition: |Borrower can view the details of book (description and owner username) that he borrowed from different owners. 
+Basic Flow:| 1. Click “My Library” page 2. Choose the book from “Borrowed from Buddy” which user wants to view. 3. The description of the book will be showed.
+Alternative Flow: | None
+Exception Flow: |None
+Include: |None
+Related Artifacts:| Use case 06.02.01
 
-ID: 06.03.01
-Name: Borrower view borrowed book
-Participating Actors: User (as borrower)
-Goal: As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.
-Trigger: User (as borrower) Click book from “Borrowed from Buddy” 
-Precondition: There is an available book which has borrowed from owner.
-Postcondition: Borrower can view the details of book (description and owner username) that he borrowed from different owners. 
-Basic Flow: 1. Click “My Library” page
-2. Choose the book from “Borrowed from Buddy” which user wants to view.
-3. The description of the book will be showed.
-Alternative Flow:  None
-Exception Flow: None
-Include: None
-Related Artifacts: Use case 06.02.01
+Type|Description
+ID:| 07.01.01
+-----|-----
+Name: |Borrow by Scanning 
+Participating Actors:| User (as borrower)
+Goal: |As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
+Trigger:| 1. User (as borrower) selects “ISBN” button on “Edit” page.
+Precondition:| There is an available book which has be borrowed.
+Postcondition:| Borrower will scan the book ISBN code to denote that book is available to hand over.
+Basic Flow:|1. User(as Borrower) Choose the book from “Borrowed from Buddy” 2. Click the black button on bottom right corner. 2. “ISBN” button on “Edit” page is clicked. 3. The book ISBN code will be scanned after that. 4.ISBN code will be automatically saved on ISBN line
+Alternative Flow:| 3.1 ISBN code is typed
+Exception Flow:|No ISBN code is saved. 4.1 User (as borrower) chooses not to save the ISBN code.
+Include:|None
 
+Type|Description
+ID: |07.02.01
+-----|-----
+Name: |Receive by Scanning 
+Participating Actors: |User (as Owner)
+Goal: |As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
+Trigger: |User selects “ISBN” button on “Edit” page.
+Precondition: |There is an available book which will be returned.
+Postcondition:| User will scan the book ISBN code to confirm that book is available.
+Basic Flow:|1. User (as Owner) Choose the book from “Borrowed” in “Owned by me”. 2. Click the black button on bottom right corner. 2. “ISBN” button on “Edit” page is clicked. 3. The book ISBN code will be scanned after that. 4.ISBN code will be automatically saved on ISBN line
+Alternative Flow: | 3.1 ISBN code is typed
+Exception Flow: | No ISBN code is saved. 4.1 User (as owner) chooses not to save the ISBN code.
+Include: | None
+Related Artifacts: | Use case 07.01.01
 
-ID: 07.01.01
-Name: Borrow by Scanning 
-Participating Actors: User (as borrower)
-Goal: As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
-Trigger: 1. User (as borrower) selects “ISBN” button on “Edit” page.
-Precondition: There is an available book which has be borrowed.
-Postcondition: Borrower will scan the book ISBN code to denote that book is available to hand over.
-Basic Flow: 
-1. User(as Borrower) Choose the book from “Borrowed from Buddy”
-2. Click the black button on bottom right corner.
-2. “ISBN” button on “Edit” page is clicked.
-3. The book ISBN code will be scanned after that.
-4.ISBN code will be automatically saved on ISBN line
-Alternative Flow: 3.1 ISBN code is typed
-Exception Flow: No ISBN code is saved
-4.1 User (as borrower) chooses not to save the ISBN code.
-Include: None
+Type|Description
+ID: |08.01.01
+-----|-----
+Name: |Owner attach photograph
+Participating Actors:| User (as Owner)
+Goal: |As an owner, I want to optionally attach a photograph to a book of mine.
+Trigger: |Click the button with “New Picture” on Edit page.
+Precondition: |There are available photograph and books that belong to owner.
+Postcondition: |User will attach a photograph to a book that belongs to owner.  
+Basic Flow:|1. User (as Owner) Choose the book from “Borrowed” in “Owned by me”. 2. Click the black button on bottom right corner. 3. “Black pencil” button in “Book image” is clicked. 4. Click “New Picture” button. 5. A photograph will be attached.
+Alternative Flow:| None
+Exception: |No photograph is saved. 5.1: User (as Owner) chooses not to save graph.
+Include: |None
 
-ID: 07.02.01
-Name: Receive by Scanning 
-Participating Actors: User (as Owner)
-Goal: As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
-Trigger: User selects “ISBN” button on “Edit” page.
-Precondition: There is an available book which will be returned.
-Postcondition: User will scan the book ISBN code to confirm that book is available.
-Basic Flow: 
-1. User (as Owner) Choose the book from “Borrowed” in “Owned by me”.
-2. Click the black button on bottom right corner.
-2. “ISBN” button on “Edit” page is clicked.
-3. The book ISBN code will be scanned after that.
-4.ISBN code will be automatically saved on ISBN line
-Alternative Flow: 3.1 ISBN code is typed
-Exception Flow: No ISBN code is saved
-4.1 User (as owner) chooses not to save the ISBN code.
-Include: None
-Related Artifacts: Use case 07.01.01
+Type|Description
+ID:|08.02.01
+-----|-----
+Name:|Owner delete photograph
+Participating Actors:|User (as Owner)
+Goal:|As an owner, I want to delete any attached photograph for a book of mine.
+Trigger:|Click the button with “Delete image” on Edit page
+Precondition:|There are available photograph and books that belong to user.
+Postcondition:|User will delete a photograph from a book that belongs to user.  
+Basic Flow:|1. User (as Owner) Choose the book from “Borrowed” in “Owned by me”. 2. Click the black button on bottom right corner. 3. “Black pencil” button in “Book image” is clicked. 4. Click “Delete image” button. 5. A photograph will be deleted if user chooses to delete it.
+Alternative Flow:|None
+Exception Flow:|No photograph is deleted
+5.1:|User (as Owner) chooses not to delete it.
+Include:|None
 
-ID: 08.01.01
-Name: Owner attach photograph
-Participating Actors: User (as Owner)
-Goal: As an owner, I want to optionally attach a photograph to a book of mine.
-Trigger: Click the button with “New Picture” on Edit page.
-Precondition: There are available photograph and books that belong to owner.
-Postcondition: User will attach a photograph to a book that belongs to owner.  
-Basic Flow: 
-1. User (as Owner) Choose the book from “Borrowed” in “Owned by me”.
-2. Click the black button on bottom right corner.
-3. “Black pencil” button in “Book image” is clicked.
-4. Click “New Picture” button.
-5. A photograph will be attached.
-Alternative Flow: None
-Exception: No photograph is saved
-5.1: User (as Owner) chooses not to save graph.
-Include: None
-
-ID: 08.02.01
-Name: Owner delete photograph
-Participating Actors: User (as Owner)
-Goal: As an owner, I want to delete any attached photograph for a book of mine.
-Trigger: Click the button with “Delete image” on Edit page
-Precondition: There are available photograph and books that belong to user.
-Postcondition: User will delete a photograph from a book that belongs to user.  
-Basic Flow:
-1. User (as Owner) Choose the book from “Borrowed” in “Owned by me”.
-2. Click the black button on bottom right corner.
-3. “Black pencil” button in “Book image” is clicked.
-4. Click “Delete image” button.
-5. A photograph will be deleted if user chooses to delete it.
-Alternative Flow: None
-Exception Flow: No photograph is deleted
-5.1: User (as Owner) chooses not to delete it.
-Include: None
-ID: 08.03.01
-Name: Owner attach photographs
-Participating Actors: User (as Owner)
-Goal: As an owner, I want to optionally attach any photograph for a book.
-Trigger: Click the button with “New Picture” on Edit page.
-Precondition: There are available photograph and books.
-Postcondition: User will attach any photograph to a book.  
-Basic Flow:
-1. User (as Owner) click the “pink plus button on bottom right corner of “My Library” page.
-2. “Black pencil” button in “Book image” is clicked on Edit page.
-3. Click “New Picture” button.
-4. A photograph will be attached.
-Alternative Flow: None
-Exception Flow: No photograph is saved
-4.1: User (as Owner) chooses not to save graph.
-Include: None
+Type|Description
+ID:|08.03.01
+-----|-----
+Name:|Owner attach photographs
+Participating Actors:|User (as Owner)
+Goal:|As an owner, I want to optionally attach any photograph for a book.
+Trigger:|Click the button with “New Picture” on Edit page.
+Precondition:|There are available photograph and books.
+Postcondition:|User will attach any photograph to a book.  
+Basic Flow:|1. User (as Owner) click the “pink plus button on bottom right corner of “My Library” page. 2. “Black pencil” button in “Book image” is clicked on Edit page. 3. Click “New Picture” button. 4. A photograph will be attached.
+Alternative Flow:|None
+Exception Flow:|No photograph is saved
+4.1:|User (as Owner) chooses not to save graph.
+Include:|None
 
 ID: 09.01.01
 Name: Owner specify locations
