@@ -1,7 +1,6 @@
 <a name="top-of-page"></a>
-Use cases for user stories
-
-### User Stories
+## Use cases for user stories
+ User Stories
 * [US 01.01.01](#US-01.01.01)
 * [US 01.02.01](#US-01.02.01)
 * [US 01.03.01](#US-01.03.01)
@@ -25,6 +24,8 @@ Use cases for user stories
 * [US 05.02.01](#US-05.02.01)
 * [US 05.03.01](#US-05.03.01)
 * [US 05.04.01](#US-05.04.01)
+---
+---
 ---
 
 <a name="US-01.01.01"></a>
