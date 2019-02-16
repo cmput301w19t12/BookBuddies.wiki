@@ -322,8 +322,8 @@ Exception Flow|None
 Includes| 
 
 Type|Description
-ID|06.01.01
 -----|-----
+ID|06.01.01
 Name:|Lend by Scanning 
 Participating Actors:|User (as Owner)
 Goal:|As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
@@ -336,8 +336,8 @@ Exception Flow:|No ISBN code is saved. 4.1 User (as owner) chooses not to save t
 Include:|None
 
 Type|Description
-ID:|06.02.01
 -----|-----
+ID:|06.02.01
 Name:|Confirm borrow by Scanning 
 Participating Actors:|User (as borrower)
 Goal:|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
@@ -350,8 +350,8 @@ Exception Flow: |No ISBN code is saved. 4.1 User (as borrower) chooses not to sa
 Include: |None
 
 Type|Description
-ID:| 06.03.01
 -----|-----
+ID:| 06.03.01
 Name: |Borrower view borrowed book
 Participating Actors:| User (as borrower)
 Goal:|As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.
@@ -365,8 +365,8 @@ Include: |None
 Related Artifacts:| Use case 06.02.01
 
 Type|Description
-ID:| 07.01.01
 -----|-----
+ID:| 07.01.01
 Name: |Borrow by Scanning 
 Participating Actors:| User (as borrower)
 Goal: |As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
@@ -379,8 +379,8 @@ Exception Flow:|No ISBN code is saved. 4.1 User (as borrower) chooses not to sav
 Include:|None
 
 Type|Description
-ID: |07.02.01
 -----|-----
+ID: |07.02.01
 Name: |Receive by Scanning 
 Participating Actors: |User (as Owner)
 Goal: |As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
@@ -394,8 +394,8 @@ Include: | None
 Related Artifacts: | Use case 07.01.01
 
 Type|Description
-ID: |08.01.01
 -----|-----
+ID: |08.01.01
 Name: |Owner attach photograph
 Participating Actors:| User (as Owner)
 Goal: |As an owner, I want to optionally attach a photograph to a book of mine.
@@ -408,8 +408,8 @@ Exception: |No photograph is saved. 5.1: User (as Owner) chooses not to save gra
 Include: |None
 
 Type|Description
-ID:|08.02.01
 -----|-----
+ID:|08.02.01
 Name:|Owner delete photograph
 Participating Actors:|User (as Owner)
 Goal:|As an owner, I want to delete any attached photograph for a book of mine.
@@ -423,8 +423,8 @@ Exception Flow:|No photograph is deleted
 Include:|None
 
 Type|Description
-ID:|08.03.01
 -----|-----
+ID:|08.03.01
 Name:|Owner attach photographs
 Participating Actors:|User (as Owner)
 Goal:|As an owner, I want to optionally attach any photograph for a book.
