@@ -11,7 +11,7 @@
 
 [Wow Factor](#WowFactor)
 
-
+---
 <a name="Book"></a>
 ### Book
 A book in the context of the app is a reference to a real, physical print copy of a book belonging to an owner. A book can be temporarily be borrowed by a borrower. A book has the attributes:
