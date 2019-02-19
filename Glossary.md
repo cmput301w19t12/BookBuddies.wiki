@@ -1,10 +1,10 @@
 ## Terms
 * [Book](#Book)
-* [Book](#User)
-* [Book](#Owner)
-* [Book](#PotentialBorrower)
-* [Book](#Borrower)
-* [Book](#WowFactor)
+* [User](#User)
+* [Owner](#Owner)
+* [Potential Borrower](#PotentialBorrower)
+* [Borrower](#Borrower)
+* [Wow Factor](#WowFactor)
 
 <a name="Book"></a>
 ### Book
