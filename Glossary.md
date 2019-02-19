@@ -1,4 +1,10 @@
+## Terms
 * [Book](#Book)
+* [Book](#User)
+* [Book](#Owner)
+* [Book](#PotentialBorrower)
+* [Book](#Borrower)
+* [Book](#WowFactor)
 
 <a name="Book"></a>
 ### Book
@@ -26,6 +32,7 @@ The owner of a book may edit the Title, Author, Description, and photo as well a
 Owner has viewing access to all a book’s attributes in some way.
 Borrower can see all attributes except for Requests.
 
+<a name="User"></a>
 ### User
 Any person using the app, a user can have the role of owner or borrower, depending on the context. Any user should have a profile. All users have the same actions available to them:
 
@@ -65,15 +72,19 @@ Any person using the app, a user can have the role of owner or borrower, dependi
 
 * Create a new Club
 
+<a name="Owner"></a>
 ### Owner
 The role of a user in the context of a book they personally own a copy of. A user has the role of owner on books they add to their personal library. A book’s owner can modify or delete aspects of the book’s info including Description, attached photo, and other identification details. 
 
+<a name="PotentialBorrower"></a>
 ### Potential Borrower
 A role used to describe a user who has requested a book from an owner but the owner has neither accepted or declined the request.
 
+<a name="Borrower"></a>
 ### Borrower
 The role of a user in the context of a book they have in temporarily borrowed from a different owner. The user has requested the book, the owner has accepted the request and the borrower has scanned out the book. A borrower may return a book by meeting with the book’s owner and scanning back in the book.
 
+<a name="WowFactor"></a>
 ### Wow Factor
 To allow users to further engage and network with other users, we offer these functionalities
 Clubs - Allows a user to start a book club, and allow people to join their club
