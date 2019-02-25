@@ -17,6 +17,7 @@ Welcome to the BookBuddies wiki!
 
 === Project Part 3:
 * [Addressed issues from part 2]
+* * https://github.com/cmput301w19t12/BookBuddies/wiki/UI-Mockup[Updated UI Mockup]
 * https://github.com/cmput301w19t12/BookBuddies/wiki/UML-Diagrams[UML Diagrams]
 * [Unit tests]
 
