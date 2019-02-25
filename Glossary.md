@@ -109,3 +109,14 @@ Clubs forums - Allows members of a club to communicate in a forum-style environm
     - Presents user with required fields to fill in order to make an account
 * Login
     - Allows user to sign to a previously created account
+* Browse
+    - Presents the user with books that are either close to them, or have been matched to their interests
+    - User may choose to expand either list to show only books from one of the above categories in a new activity
+* My Library
+    - Presents the user with a categorized list of all the books in their current library
+* Clubs
+    - Users can view clubs they are currently a part of, view new clubs to join, or create a new club
+* Book details
+    - Presents the users with all details associated with a book
+    - If the user owns the book, they may see any pending requests on that book, or will see the user who is currently borrowing it
+    - If the user does not own the book. They are presented with the option to request the book, or the button will be grayed out if the book is currently being borrowed
