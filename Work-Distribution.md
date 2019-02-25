@@ -16,6 +16,7 @@ YunTai Liu
 
 Johnson Zhao
 * Wiki
+* Storyboard
 
 ## Project Part 3
 Brian Grenier
@@ -32,3 +33,4 @@ MeiLin Xu
 YunTai Liu
 
 Johnson Zhao
+*Test cases
