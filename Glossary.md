@@ -105,18 +105,32 @@ Clubs forums - Allows members of a club to communicate in a forum-style environm
 ---
 <a name="Views"></a>
 ### Views
-* Sign up
-    - Presents user with required fields to fill in order to make an account
-* Login
-    - Allows user to sign to a previously created account
+* Sign up and Login
+    - Sign up: User is presented with required fields to sign up for the app
+    -Login: User can login with a previously created account
 * Browse
-    - Presents the user with books that are either close to them, or have been matched to their interests
-    - User may choose to expand either list to show only books from one of the above categories in a new activity
-* My Library
-    - Presents the user with a categorized list of all the books in their current library
-* Clubs
-    - Users can view clubs they are currently a part of, view new clubs to join, or create a new club
+    - Main page: user is presented with books they may like, books in their area, and a search bar
+    - Local Book: User is presented with a longer list of local books to borrow, including the search bar
+    - Recommended books: User is presented with a longer list of recommended books, including the search bar
+* Search
+    - Search available only: User chooses to only search for books that are available to borrow
+    - Search unavailable included: User chooses to include unavailable books in the search results
 * Book details
-    - Presents the users with all details associated with a book
-    - If the user owns the book, they may see any pending requests on that book, or will see the user who is currently borrowing it
-    - If the user does not own the book. They are presented with the option to request the book, or the button will be grayed out if the book is currently being borrowed
+    - Not owned book: If a user views the details of a book they do not own, they will see book details, but also will see a prompt to request the book. If the book is currently being borrowed, the prompt will be grayed out
+    - Owned Book: If the user views a book they own, they will see the book details, any pending requests on that book, or who is currently borrowing it, and will have the option to edit the details of the book 
+* My Library
+    - All books: Presents a categorized view of all the books in your library
+    - List expansion: If the user clicks to expand one of the categories, all the books in that category will be listed
+    - Book long press: If the user long presses on a book, the user will select that book, and has the option to select other book, to be deleted
+    - Book addition: If the user chooses to add a new book to their library, they will be prompted to enter the details manually, or can scan the ISBN code of the book
+    - Image addition: The user has the option of a adding a picture to a book either through their local images, or may take a new photo
+* Clubs
+    - Main page: User can view clubs, they are currently in, search for new clubs, or create a new club
+    - Club page: User can club details, the next upcoming events, they books they are currently reading as a group, and short list of club members
+    - If the user is the owner of a club, they may edit the details of that club
+    - Club chat: The user can communicate with other members through the club group chat
+    - Events: the user can see all events attached to a club, and the details of each event
+    - Members list: The user can see a list of all members in the club, and can click to see their profiles
+* Geolocation
+    - Event meetup: Owner of an event can set a geolocation for the event
+    - Book swap meetup:  the user can set a geolocation to meet and exchange a book
