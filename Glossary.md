@@ -101,3 +101,11 @@ To allow users to further engage and network with other users, we offer these fu
 Clubs - Allows a user to start a book club, and allow people to join their club
 Event Scheduling - Allows members of a club to coordinate meeting times
 Clubs forums - Allows members of a club to communicate in a forum-style environment
+
+---
+<a name="Views"></a>
+### Views
+* Sign up
+    - Presents user with required fields to fill in order to make an account
+* Login
+    - Allows user to sign to a previously created account
