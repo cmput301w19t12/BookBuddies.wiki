@@ -1,37 +1,37 @@
 ## Project Part 2
-Brian Grenier
+<u>Brian Grenier</u>
 * Storyboard
 
-Dexter Fournier 
+<u>Dexter Fournier</u>
 * Storyboard
 
-Ayub Ahmed
+<u>Ayub Ahmed</u>
 * Release Plan
 
-MeiLin Xu
+<u>MeiLin Xu</u>
 * Use Cases
 
-YunTai Liu
+<u>YunTai Liu</u>
 * Use Cases
 
-Johnson Zhao
+<u>Johnson Zhao</u>
 * Wiki
 * Storyboard
 
 ## Project Part 3
-Brian Grenier
+<u>Brian Grenier</u>
 * UML Diagram
 * Database Set Up
 
-Dexter Fournier 
+<u>Dexter Fournier</u>
 
-Ayub Ahmed
+<u>Ayub Ahmed</u>
 * UML Diagram
 
-MeiLin Xu
+<u>MeiLin Xu</u>
 * Test cases
 
-YunTai Liu
+<u>YunTai Liu</u>
 
-Johnson Zhao
+<u>Johnson Zhao</u>
 * Test cases
