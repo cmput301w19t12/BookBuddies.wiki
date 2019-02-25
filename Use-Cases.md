@@ -464,56 +464,56 @@ Alternative Flow: |Different ways to choose a book. 2.1 Use search line to find 
 Exception Flow: |None
 Include:| None
 
-ID:| 10.01.01
+ID:|10.01.01
 -----|-----
-Name: |Club Create Group
-Participating Actors: |User (as owner)
-Goal: |As a user, I want to be able to create a group where I can add members to discuss books.
-Trigger: |Click “black pencil” button to create a account
-Precondition: |User already register an account for app.
-Postcondition: |Owner creates a group to add members to discuss books.
-Basic Flow:|1.
-Alternative Flow: |Edit the club. 3.1
-Exception Flow:| No club is created. 3.1 User chooses not to create a club.
-Include: |None
+Name:|Create Club
+Participating Actors:|User
+Goal:|Allow users to create clubs to discuss books and meet up.
+Trigger:|Click create club button (red "+" symbol in social tab).
+Precondition:|User has a registered account.
+Postcondition:|User is the owner of a club they created.
+Basic Flow:|1. Click the create club button. 2. User prompted to enter a name for the club. 3. User prompted to enter a picture for the club. 4. Club is created.
+Alternative Flow:|1. Click the create club button. 2. User clicks cancel and club creation is aborted.
+Exception Flow:|None
+Include:|None
 
-ID:| 10.02.01
+ID:|10.02.01
 -----|-----
-Name: |Club add people
-Participating Actors: |User (as owner)
-Goal: |As a club owner, I want to be able to add people to my club.
-Trigger: |User clicks “Club Members” part
-Precondition:| User has his own group.
-Postcondition: |Owner is able to add people to a personal club.
-Basic Flow: 1.|Click “Club Members” part on Clubs page. 2.
-Alternative Flow:|2.1
-Exception Flow:|3..
+Name:|Club Add Members
+Participating Actors:|User (as club owner)
+Goal:|Club owner is able to add members into the club.
+Trigger:|User clicks the add club member button in members activity.
+Precondition:|User is owner of the club.
+Postcondition:|Users are added to the club as members.
+Basic Flow:|1. Click “Club Members” button on club page. 2. Click the add club member button in members page. 3. Choose a user to add as a member. 4. User is added as a member of the club.
+Alternative Flow:|1. Click the add club member button. 2. User clicks cancel and member addition is aborted.
+Exception Flow:|None
 
-ID: |10.03.01
+ID:|10.03.01
 -----|-----
-Name: |Club edit page
-Participating Actors:| User (as Owner)
-Goal: |As a club owner, I want to edit the club page.
-Trigger:| Click “black pencil” button to edit the club page.
-Precondition: |User has his own club.
-Postcondition: |Owner can edit the club page.
-Basic Flow: |1.
-Alternative Flow:|2.1
-Exception Flow:| None
-Include : |None 
+Name:|Club Edit Page
+Participating Actors:|User (as club owner)
+Goal:|Club owner is able to customize their club page.
+Trigger:|Click the edit club (pencil icon) button on the club page.
+Precondition:|User is the owner of the club.
+Postcondition:|Club page is customized.
+Basic Flow:|1. Club owner clicks the edit club button. 2. Owner clicks on items he wants to edit. 3. Text prompt appears allowing owner to set new texts. 4. Owner clicks the exit edit mode button. 5. Owner selects save changes. 6. Club page is updated to match changes the owner made.
+Alternative Flow:|1. Club owner clicks the edit club button. 2. Owner clicks on items he wants to edit. 3. Text prompt appears allowing owner to set new texts. 4. Owner clicks the exit edit mode button. 5. Owner selects discard changes. 6. Club page is not changed.
+Exception Flow:|None
+Include:|None 
 
-ID: |10.04.01
+ID:|10.04.01
 -----|-----
-Name: |Club create event
-Participating Actors: |User (as owner)
-Goal: |As a club owner, I want to be able to create an event.
-Trigger: |Click red button on middle of club page
-Precondition: |User has his own group.
-Postcondition: |Owner can create an event.
-Basic Flow:|1.
-Alternative Flow: |2.1
-Exception Flow: |None
-Include Flow: |User case 10.05.01 and User case 10.06.01
+Name:|Club Create Event
+Participating Actors:|User (as club owner)
+Goal:|Club owner is able to create an event with geolocation and information of the event for club members to meet.
+Trigger:|Clicking the create club event button.
+Precondition:|User is the owner of the club and there is no already existing event.
+Postcondition:|An event is created.
+Basic Flow:|1. Club owner clicks creat event button. 2. Club owner prompted to enter event name. 3. Club owner prompted to enter event description. 4. Club owner prompted to enter event location. 5. Event is created.
+Alternative Flow:|1. Club owner clicks creat event button. 2. Club owner clicks cancel. 3. Event creation aborted.
+Exception Flow:|1. Event already exists. 2. Event creation aborted.
+Includes:|Use cases 10.05.01 and 10.06.01
 
 ID: |10.05.01
 -----|-----
