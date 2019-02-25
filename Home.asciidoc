@@ -20,7 +20,7 @@ Welcome to the BookBuddies wiki!
     - https://github.com/cmput301w19t12/BookBuddies/wiki/UI-Mockup[Updated UI Mockup]
     - https://github.com/cmput301w19t12/BookBuddies/blob/master/doc/wow_user_stories.txt[Wow User Stories]
     - https://github.com/cmput301w19t12/BookBuddies/wiki/Work-Distribution[Work Distribution]
-    - https://github.com/cmput301w19t12/BookBuddies/wiki/Glossary[Glossary Views]
+    - https://github.com/cmput301w19t12/BookBuddies/wiki/Glossary#Views[Glossary Views]
 * https://github.com/cmput301w19t12/BookBuddies/wiki/UML-Diagrams[UML Diagrams]
 * https://github.com/cmput301w19t12/BookBuddies/tree/master/app/src/test/java/com/cmput301w19t12/bookbuddies[Unit tests]
 
