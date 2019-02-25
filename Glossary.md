@@ -118,6 +118,7 @@ Clubs forums - Allows members of a club to communicate in a forum-style environm
 * Book details
     - Not owned book: If a user views the details of a book they do not own, they will see book details, but also will see a prompt to request the book. If the book is currently being borrowed, the prompt will be grayed out
     - Owned Book: If the user views a book they own, they will see the book details, any pending requests on that book, or who is currently borrowing it, and will have the option to edit the details of the book 
+    - Request response: The user can see all requests on a book, and choose to accept one, which will delete all others
 * My Library
     - All books: Presents a categorized view of all the books in your library
     - List expansion: If the user clicks to expand one of the categories, all the books in that category will be listed
