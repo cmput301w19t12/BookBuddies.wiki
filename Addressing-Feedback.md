@@ -14,4 +14,4 @@ User Interface:
 
 Glossary:
 1. Add brief descriptions for user views/screens/activities
-**Addressed by [insert name]**
+**Addressed by Brian Grenier**
