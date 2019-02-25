@@ -19,6 +19,8 @@ Johnson Zhao
 
 ## Project Part 3
 Brian Grenier
+* UML Diagram
+* Database Set Up
 
 Dexter Fournier 
 
