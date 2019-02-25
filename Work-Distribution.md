@@ -29,6 +29,7 @@ Ayub Ahmed
 * UML Diagram
 
 MeiLin Xu
+* Test cases
 
 YunTai Liu
 
