@@ -11,6 +11,8 @@
 
 [Wow Factor](#WowFactor)
 
+[Views](#Views)
+
 ---
 <a name="Book"></a>
 ### Book
