@@ -23,6 +23,7 @@ Brian Grenier
 Dexter Fournier 
 
 Ayub Ahmed
+* UML Diagram
 
 MeiLin Xu
 
