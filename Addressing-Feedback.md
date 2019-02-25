@@ -8,18 +8,10 @@ Requirements:
 
 User Interface:
 1. UI mockup screens are not showed in the wiki. 
-**Addressed by [insert name]**
+**Addressed by Brian Grenier**
 2. Label the transition between screens in the storyboard.
-**Addressed by [insert name]**
-3. Does not cover all use cases.
-**Addressed by [insert name]**
-
-Release Planning:
-1. Clear planning and refers to requirements.
-**Addressed by [insert name]**
+**Addressed by Brian Grenier**
 
 Glossary:
-1. Clear glossary.
-**Addressed by [insert name]**
-2. Add brief descriptions for user views/screens/activities
+1. Add brief descriptions for user views/screens/activities
 **Addressed by [insert name]**
