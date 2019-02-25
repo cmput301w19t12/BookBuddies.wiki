@@ -15,8 +15,9 @@ Welcome to the BookBuddies wiki!
 * https://github.com/cmput301w19t12/BookBuddies/wiki/Release-Plan[Release Plan]
 * https://github.com/cmput301w19t12/BookBuddies/wiki/Glossary[Glossary]
 
+---
 === Project Part 3:
-* Addressed issues from part 2
+*  https://github.com/cmput301w19t12/BookBuddies/wiki/Addressing-Feedback[Addressed issues from part 2]
     - https://github.com/cmput301w19t12/BookBuddies/wiki/UI-Mockup[Updated UI Mockup]
     - https://github.com/cmput301w19t12/BookBuddies/blob/master/doc/wow_user_stories.txt[Wow User Stories]
     - https://github.com/cmput301w19t12/BookBuddies/wiki/Work-Distribution[Work Distribution]
@@ -24,7 +25,9 @@ Welcome to the BookBuddies wiki!
 * https://github.com/cmput301w19t12/BookBuddies/wiki/UML-Diagrams[UML Diagrams]
 * https://github.com/cmput301w19t12/BookBuddies/tree/master/app/src/test/java/com/cmput301w19t12/bookbuddies[Unit tests]
 
+---
 === Project Part 4:
 
+---
 === Project Part 5:
 * https://www.youtube.com/watch?v=dQw4w9WgXcQ[Video for app]
