@@ -16,7 +16,7 @@ Welcome to the BookBuddies wiki!
 * https://github.com/cmput301w19t12/BookBuddies/wiki/Glossary[Glossary]
 
 === Project Part 3:
-* [Addressed issues from part 2]
+* Addressed issues from part 2
     - https://github.com/cmput301w19t12/BookBuddies/wiki/UI-Mockup[Updated UI Mockup]
     - https://github.com/cmput301w19t12/BookBuddies/blob/master/doc/wow_user_stories.txt[Wow User Stories]
     - https://github.com/cmput301w19t12/BookBuddies/wiki/Work-Distribution[Work Distribution]
