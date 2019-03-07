@@ -24,6 +24,7 @@
 * Database Set Up
 
 <u>Dexter Fournier</u>
+* Test Cases
 
 <u>Ayub Ahmed</u>
 * UML Diagram
