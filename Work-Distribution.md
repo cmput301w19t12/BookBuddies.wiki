@@ -49,7 +49,8 @@
 * Profile, clubs info pages
 
 <u>Ayub Ahmed</u>
-* 
+* my library, clubs tab pages
+* intent testing
 
 <u>MeiLin Xu</u>
 * Not yet entered
