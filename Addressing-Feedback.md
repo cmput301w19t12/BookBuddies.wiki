@@ -15,3 +15,12 @@ User Interface:
 Glossary:
 1. Add brief descriptions for user views/screens/activities
 **Addressed by Brian Grenier**
+
+
+### Feedback from Part 3:
+UML Diagram:
+1. Add notes to the model class for good understanding.
+**Addressed by Brian Grenier**
+
+Unit Testing:
+**Addressed by Brian Grenier**
