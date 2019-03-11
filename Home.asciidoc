@@ -27,6 +27,9 @@ Welcome to the BookBuddies wiki!
 
 ---
 === Project Part 4:
+*  https://github.com/cmput301w19t12/BookBuddies/wiki/Addressing-Feedback[Addressed issues from part 2]
+    - https://github.com/cmput301w19t12/BookBuddies/tree/master/app/src/test/java/com/cmput301w19t12/bookbuddies[Unit Tests]
+    - https://github.com/cmput301w19t12/BookBuddies/wiki/UML-Diagrams[UML Diagrams]
 
 ---
 === Project Part 5:
