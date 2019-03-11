@@ -37,3 +37,25 @@
 
 <u>Johnson Zhao</u>
 * Test cases
+
+## Project Part 4
+<u>Brian Grenier</u>
+* UML changes
+* Unit test changes
+* Firebase interactions
+* sign in, register, add book pages
+
+<u>Dexter Fournier</u>
+* Profile, clubs info pages
+
+<u>Ayub Ahmed</u>
+* 
+
+<u>MeiLin Xu</u>
+* 
+
+<u>YunTai Liu</u>
+* 
+
+<u>Johnson Zhao</u>
+*
