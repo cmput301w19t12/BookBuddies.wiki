@@ -56,7 +56,7 @@
 * club main pages
 
 <u>YunTai Liu</u>
-* Not yet entered
+* Book Deatils, add new book button, misc fixes
 
 <u>Johnson Zhao</u>
 * Not yet entered
