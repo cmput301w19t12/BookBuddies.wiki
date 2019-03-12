@@ -53,7 +53,7 @@
 * intent testing
 
 <u>MeiLin Xu</u>
-* Not yet entered
+* club main pages
 
 <u>YunTai Liu</u>
 * Not yet entered
