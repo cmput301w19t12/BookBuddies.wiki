@@ -14,6 +14,7 @@ Welcome to the BookBuddies wiki!
 * https://github.com/cmput301w19t12/BookBuddies/wiki/Use-Cases[Use Cases]
 * https://github.com/cmput301w19t12/BookBuddies/wiki/Release-Plan[Release Plan]
 * https://github.com/cmput301w19t12/BookBuddies/wiki/Glossary[Glossary]
+* https://github.com/cmput301w19t12/BookBuddies/tree/master/doc/JavaDoc[JavaDoc]
 
 ---
 === Project Part 3:
