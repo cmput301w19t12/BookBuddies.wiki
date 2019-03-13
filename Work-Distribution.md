@@ -49,7 +49,7 @@
 * Profile, clubs info pages
 
 <u>Ayub Ahmed</u>
-* my library and clubs fragments
+* my library and clubs tabs functionality
 * add club page & functionality
 * detailed book list
 * intent testing
