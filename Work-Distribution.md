@@ -49,7 +49,9 @@
 * Profile, clubs info pages
 
 <u>Ayub Ahmed</u>
-* my library, clubs tab pages
+* my library and clubs fragments
+* add club page & functionality
+* detailed book list
 * intent testing
 
 <u>MeiLin Xu</u>
