@@ -61,4 +61,4 @@
 * Book Deatils, add new book button, misc fixes
 
 <u>Johnson Zhao</u>
-* Not yet entered
+* Clubs page
