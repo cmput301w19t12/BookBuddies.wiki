@@ -38,4 +38,6 @@ Welcome to the BookBuddies wiki!
 
 ---
 === Project Part 5:
+*  https://github.com/cmput301w19t12/BookBuddies/wiki/Addressing-Feedback[Addressed issues from part 4]
+    - https://github.com/cmput301w19t12/BookBuddies/wiki/Software-Reuse[Software Reuse Statement]
 * https://www.youtube.com/watch?v=dQw4w9WgXcQ[Video for app]
