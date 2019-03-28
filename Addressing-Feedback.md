@@ -24,3 +24,7 @@ UML Diagram:
 
 Unit Testing:
 **Addressed by Brian Grenier**
+
+
+### Feedback from Part 4:
+1. Reuse statement added
