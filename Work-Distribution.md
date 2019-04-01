@@ -62,3 +62,14 @@
 
 <u>Johnson Zhao</u>
 * Clubs page
+
+
+##Project Part 5
+
+<u>Brian Grenier</u>
+* Book searching process
+* book transaction process
+* book requesting
+* borrowing books list
+* using ISBN from scanner to get book details from google books api
+* setting transaction locations
