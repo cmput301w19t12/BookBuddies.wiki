@@ -79,4 +79,15 @@
 * geo location (partial)
 * advertisement on browse fragment
 * misc collaborations
-* small changes on club fragment    
+* small changes on club fragment  
+
+<u>Dexter Fournier</u>
+* Geolocation Backend fucntionality (Places API)
+* Fixing Club Chat functionality
+* book requesting
+* Club edit, join, and delete
+* Adding delete books ability
+* view other user's profiles
+* view club members & their profiles
+* miscellaneous bugfixes and database testing
+* made the logo.   
