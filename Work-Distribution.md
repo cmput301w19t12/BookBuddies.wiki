@@ -82,6 +82,7 @@
 * small changes on club fragment  
 
 <u>Dexter Fournier</u>
+* Barcode Scanning
 * Geolocation Backend fucntionality (Places API)
 * Fixing Club Chat functionality
 * book requesting
