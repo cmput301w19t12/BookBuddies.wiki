@@ -73,3 +73,4 @@
 * borrowing books list
 * using ISBN from scanner to get book details from google books api
 * setting transaction locations
+* browse page suggested books list
