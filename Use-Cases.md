@@ -502,51 +502,19 @@ Alternative Flow:|1. Club owner clicks the edit club button. 2. Owner clicks on 
 Exception Flow:|None
 Include:|None 
 
-ID:|10.04.01
------|-----
-Name:|Club Create Event
-Participating Actors:|User (as club owner)
-Goal:|Club owner is able to create an event with geolocation and information of the event for club members to meet.
-Trigger:|Clicking the create club event button.
-Precondition:|User is the owner of the club and there is no already existing event.
-Postcondition:|An event is created.
-Basic Flow:|1. Club owner clicks creat event button. 2. Club owner prompted to enter event name. 3. Club owner prompted to enter event description. 4. Club owner prompted to enter event location. 5. Event is created.
-Alternative Flow:|1. Club owner clicks creat event button. 2. Club owner clicks cancel. 3. Event creation aborted.
-Exception Flow:|1. Event already exists. 2. Event creation aborted.
-Includes:|Use cases 10.05.01 and 10.06.01
-
-ID: |10.05.01
------|-----
-Name: |Club view geolocation
-Participating Actors:| User (as owner)
-Goal: |As a club member, I want to set the geolocation of an event.
-Trigger:| Click “purple direction” button to view the location
-Precondition:| User has his own group.
-Postcondition: |Owner can set geolocation of an event.
-Basic Flow:| 
-
-ID: |10.06.01
------|-----
-Name: |Club Set Time
-Participating Actors: |User (as Owner)
-Goal: |As a club owner, I want to set a time for an event.
-Trigger:|Precondition: User is a club owner.
-Postcondition: |User sets a time for an event.
-Basic Flow:|1. Create an event for the club.2.User set the time for the event
-
-ID: |10.07.01
+ID: |10.04.01
 -----|-----
 Name: |Member view club information
 Participating Actors:| User (as member)
-Goal: |As a club member, I want to be able to view club information such as the club name, the book the club is reading, and what chapter of the book the club is on.
+Goal: |As a club member, I want to be able to view club information such as the club name, the club members, and the book the club is reading.
 Trigger: |Click club page to view all information
 Precondition: |User already joins this club.
-Postcondition: |Owner can view club information such as the club name, the book the club is reading, and what chapter of the book the club is on.
+Postcondition: |Owner can view club information such as the club name, the book the club is reading, and who is in the club.
 Basic Flow: |1. User click club description to view information.
 Alternative Flow: |2.1 Owner view club name 2.2
 Include : |User case 10.11.01
 
-ID: |10.08.01
+ID: |10.05.01
 -----|-----
 Name: |Member chat 
 Participating Actors: |User (as member)
@@ -557,7 +525,7 @@ Postcondition: |Owner can chat with other members.
 Basic Flow:| 1. User click conversation button to chat with other members on club page.
 Include :| None
 
-ID:| 10.09.01
+ID:| 10.06.01
 -----|-----
 Name: |Member leaves group
 Participating Actors: |User (as member)
@@ -568,7 +536,7 @@ Postcondition:| User leaves the club.
 Basic Flow:| 1. User click “leave” button to leave a chat.
 Include : |None
 
-ID: |10.10.01
+ID: |10.07.01
 -----|-----
 Name: |Member search for club
 Participating Actors:| User (as member)
@@ -581,7 +549,7 @@ Alternative Flow: |None
 Exception Flow: |3.1  User does not find the club name he wants.
 Include : |None
 
-ID: |10.10.01
+ID: |10.08.01
 -----|-----
 Name: |Member view club member
 Participating Actors:| User (as member)
