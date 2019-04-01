@@ -101,3 +101,10 @@
 * Club notifications
 * Updated detailed book list
 * Other miscellaneous fixes
+
+<u>Johnson Zhao</u>
+* Video screen capture
+* Video Script
+* Video Audio
+* UML Diagram
+* Release Planning
