@@ -92,3 +92,12 @@
 * view club members & their profiles
 * miscellaneous bugfixes and database testing
 * made the logo.   
+
+<u>Ayub Ahmed</u>
+* Club search
+* Intent testing
+* Unit testing
+* Club Requests for adding members 
+* Club notifications
+* Updated detailed book list
+* Other miscellaneous fixes
