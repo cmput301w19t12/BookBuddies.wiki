@@ -81,6 +81,11 @@
 * misc collaborations
 * small changes on club fragment  
 
+<u>Mei Lin Xu</u>
+* Unit testing (partial)
+* Video Drawing
+* Video Editing
+
 <u>Dexter Fournier</u>
 * Barcode Scanning
 * Geolocation Backend fucntionality (Places API)
