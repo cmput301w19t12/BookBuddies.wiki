@@ -74,3 +74,9 @@
 * using ISBN from scanner to get book details from google books api
 * setting transaction locations
 * browse page suggested books list
+
+<u>Yun Tai Liu</u>
+* geo location (partial)
+* advertisement on browse fragment
+* misc collaborations
+* small changes on club fragment    
